@@ -44,7 +44,7 @@
 - **Backend: Laravel** — Scheduler, Queues/Horizon (Backup-Jobs, Retries), Eloquent+DB, Notifications (Alerts + Heartbeat), Sanctum-Auth (→ SaaS-Pfad). Git via `symfony/process`; GitHub-API via PHP. CLI = Artisan (`php artisan amber:backup`).
 - **Frontend: Nuxt-SPA gegen Laravel-JSON-API** (Filament verworfen — zu eng für reiche Ansichten/Diffs). Entkoppelt, skaliert zu „groß & schön" + Inhalts-Browser; dasselbe Frontend bedient self-hosted UND späteren Hosted-Tier.
 - **Repo-Layout:** Monorepo (Turborepo) — Backend + Frontend in einem Repo.
-- **Meta-Layer:** wie `laravel-pbac` (Pest, Pint, Larastan) **plus** der vorhandene Node-Meta-Layer (oxlint/oxfmt/husky/commitlint/release-please/taze).
+- **Meta-Layer:** wie `laravel-pbac` (Pest, Pint, Larastan) **plus** der vorhandene Node-Meta-Layer (oxlint/oxfmt/husky/commitlint/bumpthis/taze).
 
 ## Basis: gildstone (`../../kirchDev/gildstone`)
 
